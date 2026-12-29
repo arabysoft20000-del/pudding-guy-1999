@@ -118,7 +118,7 @@ jobs:
           compression-level: 0
 
   mux:
-    name: mux video + voice + captions
+    name: mux video + voice + SFX + music + captions
     needs: render
     runs-on: ubuntu-24.04
     timeout-minutes: 60
@@ -128,7 +128,7 @@ jobs:
       - name: Install ffmpeg + fontconfig
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends ffmpeg fontconfig fonts-dejavu-core
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg fontconfig fonts-dejavu-core python3-numpy
           mkdir -p "$HOME/.fonts" && cp assets/Cairo.ttf "$HOME/.fonts/" && fc-cache -f >/dev/null
 
       - name: Download all frames
@@ -148,14 +148,24 @@ jobs:
           PY
           python3 pudding/captions.py captions.ass
 
+      - name: Build SFX (pinned to frames) + music bed (~20 LU under voice)
+        run: |
+          mkdir -p audio
+          set -o pipefail
+          python3 pudding/audio_mix.py audio | tee audio/mix.log
+          for f in audio/sfx.wav audio/music.wav; do ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"; done
+
       - name: Encode, mux audio and captions
         run: |
           mkdir -p deliver
-          ffmpeg -y -hide_banner -loglevel warning -framerate 30 -i frames/f_%05d.png -i assets/voice.wav \
-            -filter_complex "[0:v]ass=captions.ass[v]" -map "[v]" -map 1:a \
+          ffmpeg -y -hide_banner -loglevel warning -framerate 30 -i frames/f_%05d.png \
+            -i assets/voice.wav -i audio/sfx.wav -i audio/music.wav \
+            -filter_complex "[0:v]ass=captions.ass[v];[1:a]aresample=48000,pan=stereo|c0=c0|c1=c0[vo];[vo][2:a][3:a]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.89:level=disabled[a]" \
+            -map "[v]" -map "[a]" \
             -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -r 30 \
             -c:a aac -b:a 160k -ar 44100 -t 54.30 -movflags +faststart \
             deliver/pudding_guy_$RES.mp4
+          cp audio/mix.log deliver/audio_mix.log
           ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate,nb_frames -of default=nw=1 deliver/pudding_guy_$RES.mp4
 
       - name: Contact sheets (all frames + hook)
