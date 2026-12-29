@@ -9,7 +9,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 P = dict(a.split("=", 1) for a in sys.argv[sys.argv.index("--") + 1:] if "=" in a) if "--" in sys.argv else {}
 
-rng = P.get("range", "1-1"); a, b = [int(v) for v in rng.split("-")]
+rng = P.get("range", "1-1")
+if "-" in rng:
+    a, b = [int(v) for v in rng.split("-")]; PICK = None
+else:
+    PICK = set(int(v) for v in rng.split(",") if v); a, b = min(PICK), max(PICK)
 w, h = [int(v) for v in P.get("res", "540x960").split("x")]
 spp = int(P.get("spp", 12)); out = P.get("out", "/tmp/opencode/out")
 only = [s for s in P.get("shots", "").split(",") if s]
@@ -39,7 +43,7 @@ for sh in S.SHOTS:
     if sh["f1"] < a or sh["f0"] > b: continue
     if only and sh["id"] not in only: continue
     lo = max(a, sh["f0"]); hi = min(b, sh["f1"])
-    todo = [f for f in range(lo, hi + 1, step) if not (skip and os.path.exists(os.path.join(out, "f_%05d.png" % f)))]
+    todo = [f for f in range(lo, hi + 1) if (PICK is None or f in PICK) and (f - lo) % step == 0 and not (skip and os.path.exists(os.path.join(out, "f_%05d.png" % f)))]
     if not todo: continue
     bpy.ops.wm.open_mainfile(filepath=os.path.join(sets_dir, "set_%s.blend" % sh["set"]))
     sc = bpy.context.scene
