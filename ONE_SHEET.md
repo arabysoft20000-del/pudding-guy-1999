@@ -23,3 +23,11 @@ Length: 54.29 s · words: 145 at the user's natural speed · voice speed-up 0 % 
 | 15 | "في الآخر كسب مليون وربع ميل طيران، وكمان خصم ضريبي على التبرع." 50.00–54.29 | Market | back to the market aisle, same framing as frame 0: he holds up the golden "1.25M MILES" ticket and a "TAX DEDUCTION" slip, pile and cart beside him, cashier now smiling; last frame matches frame 0's composition (loop) | "مليون وربع ميل" 51.16, "خصم ضريبي" 52.78 | final push-out bell 22 f to the wide that matches S1 frame 0 | cashier now grins, claps +8 f |
 
 Word timings live in one file (`assets/words.json` from the final voice). Gags reference words, never seconds.
+
+## Production notes (final build)
+- Shot list (15 setups, global frames at 30 fps): S1a 1-40 · S1b 41-148 · S2 149-285 · S3 286-356 · S4 357-425 · S5 426-523 · S6 524-614 · S7 615-736 · S8 737-855 · S9 856-1021 · S10a 1022-1163 · S10b 1164-1243 · S11 1244-1348 · S12 1349-1500 · S13 1501-1629.
+- Opening: S1a is a tight two-shot (0.00-1.30 s, figure ~45 % of frame height, both characters hop and flip, flying cups); hard cut at 1.30 s to S1b, a wide push-in on the growing heap with a rain of cups.
+- Camera: every shot uses a breathing bell (one speed peak per move, <= 8 f rest, peak zoom <= 0.85 %/f); S4 tilts up from feet to the heap top; S10b tilts up to the "1,000 MILES" sign; S13's last frame camera = S1a frame 0 (computed in `shots.py`).
+- Captions: `pudding/captions.py` -> `captions.ass` (Cairo, auto-fit 74-86 px, gold karaoke, lower band, always on).
+- Sound: `assets/voice.wav` (kept) + `pudding/audio_mix.py` -> 205 SFX cues pinned to 30 fps frames (~3.8/s) + one original music bed at -35 LUFS (20 LU under the stereo voice at -15 LUFS).
+- Fonts: DejaVu in `assets/fonts/` and packed into every `work/sets/*.blend` (no tofu on runners).
