@@ -128,7 +128,7 @@ jobs:
       - name: Install ffmpeg + fontconfig
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends ffmpeg fontconfig fonts-dejavu-core python3-numpy
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg fontconfig fonts-dejavu-core python3-numpy python3-pil
           mkdir -p "$HOME/.fonts" && cp assets/Cairo.ttf "$HOME/.fonts/" && fc-cache -f >/dev/null
 
       - name: Download all frames

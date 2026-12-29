@@ -34,6 +34,19 @@ def karaoke(cue):
         parts.append("{\\kf%d}%s" % (cs, w["t"]))
     return " ".join(parts)
 
+try:
+    from PIL import ImageFont
+    _FONT = ImageFont.truetype(os.path.join(PUD, "assets", "Cairo.ttf"), 100)
+except Exception:
+    _FONT = None
+
+def fit_size(text, max_px, want):
+    """largest font size (<= want, >= 62) whose rendered line fits max_px at 1080 wide."""
+    if _FONT is None: return want if len(text) <= 18 else (76 if len(text) <= 23 else 66)
+    for fs in (want, 82, 78, 74, 70, 66, 62):
+        if _FONT.getlength(text) * fs / 100.0 <= max_px: return fs
+    return 62
+
 hdr = """[Script Info]
 ScriptType: v4.00+
 PlayResX: 1080
@@ -44,8 +57,8 @@ YCbCr Matrix: TV.709
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Cairo,68,&H004FD4FF,&H00F6F6F6,&H00200E0A,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,2,70,70,300,1
-Style: Cap2,Cairo,56,&H004FD4FF,&H00F6F6F6,&H00200E0A,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,2,70,70,300,1
+Style: Cap,Cairo,84,&H004FD4FF,&H00F6F6F6,&H00160A08,&H90000000,-1,0,0,0,100,100,0,0,1,8,4,2,60,60,285,1
+Style: Cap2,Cairo,64,&H004FD4FF,&H00F6F6F6,&H00160A08,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,2,60,60,285,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -56,7 +69,8 @@ for ci, cue in enumerate(cues):
     nxt = cues[ci + 1][0]["s"] if ci + 1 < len(cues) else None
     if nxt is not None: t1 = min(max(t1, t0 + 0.3), nxt - 0.02)
     txt = karaoke(cue)
-    # long lines wrap automatically? WrapStyle 2 = no wrap; keep lines short enough by max words and font size
-    lines.append("Dialogue: 0,%s,%s,Cap,,0,0,0,,%s\n" % (tc(t0), tc(t1), txt))
+    plain = " ".join(w["t"] for w in cue)
+    fs = fit_size(plain, 940, 86)
+    lines.append("Dialogue: 0,%s,%s,Cap,,0,0,0,,{\\fs%d}%s\n" % (tc(t0), tc(t1), fs, txt))
 open(out, "w", encoding="utf8").write("".join(lines))
 print("CAPTIONS", out, "cues", len(cues), "words", len(W), "maxlen", max(len(c) for c in cues))

@@ -581,4 +581,8 @@ def build_charity():
 BUILDERS = {"market": build_market, "checkout": build_checkout, "garage": build_garage, "office": build_office, "charity": build_charity}
 if __name__ == "__main__":
     sc = BUILDERS[WHICH]()
+    for f in bpy.data.fonts:  # embed fonts so the set renders the same signs on any runner
+        if f.filepath not in ("<builtin>", ""):
+            try: f.pack()
+            except Exception as e: print("font pack failed", f.name, e)
     save_blend(os.path.join(SETS, "set_%s.blend" % WHICH))

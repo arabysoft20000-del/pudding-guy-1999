@@ -7,11 +7,14 @@ WORK = os.path.join(PUD, "work")
 CARDS = os.path.join(WORK, "cards")
 SETS = os.path.join(WORK, "sets")
 SHOTS = os.path.join(WORK, "shots")
-FONT_B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-FONT_R = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
-if not os.path.exists(FONT_B): FONT_B = None
-if not os.path.exists(FONT_R): FONT_R = None
-FONT_SERIF = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
+_FDIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "fonts")
+def _font(fn):
+    for p in (os.path.join(_FDIR, fn), os.path.join("/usr/share/fonts/truetype/dejavu", fn)):
+        if os.path.exists(p): return p
+    return None
+FONT_B = _font("DejaVuSans-Bold.ttf")
+FONT_R = _font("DejaVuSans.ttf")
+FONT_SERIF = _font("DejaVuSerif-Bold.ttf")
 
 def lin(c):
     return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
