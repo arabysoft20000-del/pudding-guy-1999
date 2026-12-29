@@ -23,9 +23,9 @@ def shot(**kw):
 
 # ---- S1 market hook: 0.00-4.94 s, global frames 1..148
 shot(id="S1", set="market", f0=1, f1=148,
-     cam=dict(loc=(0.42, -7.8, 1.72), tgt=(0.42, 0.6, 0.22), lens=31.0, push=0.0004,
-              keys=[(-45, (0.42, -7.8, 1.72), (0.42, 0.6, 0.22), 31.0),
-                    (140, (0.38, -6.9, 1.58), (0.38, 0.6, 0.92), 42.5)]),
+     cam=dict(loc=(0.42, -7.8, 1.72), tgt=(0.42, 0.6, 0.22), lens=30.0, push=0.0003,
+              keys=[(-45, (0.42, -7.8, 1.72), (0.42, 0.6, 0.22), 30.0),
+                    (140, (0.38, -6.9, 1.58), (0.38, 0.6, 0.92), 43.5)]),
      actors=[
          A("engineer", -0.28, 0.20, 2.02, [(0, "toss1"), (4, "toss2"), (8, "toss1"), (12, "toss2"), (16, "toss1"), (20, "toss2"), (24, "toss1"), (28, "toss2"), (32, "toss1"), (36, "toss2"), (40, "toss1"), (44, "toss2"), (48, "toss1"), (52, "toss2"), (56, "toss1"), (60, "toss2"), (64, "toss1"), (68, "toss2"), (72, "toss1"), (76, "toss2"), (80, "toss1"), (84, "toss2"), (88, "toss1"), (92, "toss2"), (96, "toss1"), (100, "toss2"), (104, "toss1"), (108, "toss2"), (112, "toss1"), (116, "toss2"), (120, "toss1"), (124, "toss2"), (128, "toss1"), (132, "toss2"), (136, "toss1"), (140, "toss2"), (144, "toss1")]),
          A("cashier", 0.98, -0.35, 1.90, [(0, "flat"), (5, "flat2"), (10, "question"), (15, "flat"), (20, "idle2"), (25, "shock"), (30, "flat2"), (35, "question"), (40, "flat"), (45, "hold_l"), (50, "idle"), (55, "flat2"), (60, "question"), (65, "shock2"), (70, "flat"), (75, "idle2"), (80, "flat2"), (85, "question"), (90, "flat"), (95, "shock"), (100, "flat2"), (105, "question"), (110, "flat"), (115, "idle2"), (120, "flat2"), (125, "question"), (130, "shock"), (135, "flat"), (140, "flat2"), (145, "question"), (150, "flat"), (155, "flat2"), (160, "question"), (165, "flat"), (170, "idle2"), (175, "shock"), (180, "flat2"), (185, "question"), (190, "flat"), (195, "hold_l"), (200, "idle")]),
@@ -222,7 +222,7 @@ shot(id="S13", set="market", f0=1501, f1=1629,
                     (56, (0.42, -6.65, 1.64), (0.42, 0.6, 0.8), 37.6),
                     (80, (0.48, -6.45, 1.66), (0.48, 0.6, 0.74), 34.8),
                     (86, (0.48, -6.45, 1.66), (0.48, 0.6, 0.74), 34.8),
-                    (128, (0.4141, -7.6662, 1.6992), (0.4141, 0.6, 0.3241), 32.7103)]),
+                    (128, (0.4141, -7.6662, 1.6992), (0.4141, 0.6, 0.3241), 32.0077)]),
      actors=[
          A("engineer", -0.28, 0.20, 2.02, [(0, "hold_ticket"), (5, "hold_ticket2"), (10, "hold_ticket"), (15, "hold_ticket2"), (20, "cheer"), (26, "hold_ticket"), (32, "hold_ticket2"), (38, "cheer2"), (44, "hold_ticket"), (50, "proud"), (56, "hold"), (62, "hold_l"), (68, "proud"), (74, "proud2"), (80, "cheer"), (86, "hold_ticket"), (92, "toss1"), (96, "toss2"), (100, "toss1"), (104, "toss2"), (108, "toss1"), (112, "toss2"), (116, "toss1"), (120, "toss2"), (124, "toss1"), (128, "toss1")]),
          A("cashier", 0.98, -0.35, 1.90, [(0, "laugh1"), (4, "cheer"), (8, "cheer2"), (12, "laugh1"), (16, "cheer"), (20, "cheer2"), (24, "laugh1"), (28, "cheer"), (32, "cheer2"), (36, "laugh1"), (40, "cheer"), (44, "cheer2"), (48, "laugh1"), (52, "proud"), (56, "proud2"), (60, "laugh1"), (64, "proud"), (68, "proud2"), (72, "laugh1"), (76, "proud"), (80, "proud2"), (84, "laugh1"), (88, "flat"), (92, "flat2"), (96, "flat"), (100, "flat2"), (104, "flat"), (108, "flat2"), (112, "flat"), (116, "flat2"), (120, "flat"), (124, "flat2"), (128, "flat")]),
@@ -389,7 +389,7 @@ def extra_S1(sc, sh, n, C, mt):
         f1 = fs + 11
         keys = [(fs, a[0], a[1], a[2], 1.0)] + arc_keys(a, b, fs, f1, up=0.55, scale=1.0, fade=2)[1:]
         g.key(keys, hide=(max(0, fs), f1 + 3))
-    for i, fs in enumerate((4, 40, 74, 106)):
+    for i, fs in enumerate(range(2, 146, 8)):
         g = free_cup(sc, C_P, "fgcup%d" % i, cups[(i + 1) % len(cups)], lids[i % len(lids)], band, r=0.11, h=0.16)
         a = (-1.9, -1.5, 0.50); b = (1.9, -1.6, 0.80); f1 = fs + 16
         keys = [(fs, a[0], a[1], a[2], 1.5)]
@@ -479,8 +479,8 @@ def extra_S4(sc, sh, n, C, mt):
 
 def extra_S6(sc, sh, n, C, mt):
     # Y2K badge standing on the counter between them, pops on "2000" (local 59)
-    x, y, z = 0.02, 0.66, 1.24
-    objs = sign("s6_y2k", "Y2K!", (x, y, z), 0.17, mt, C["fx"], bg="gold", txt="plate", pad_x=0.06, pad_z=0.05)
+    x, y, z = -0.06, 1.10, 2.42
+    objs = sign("s6_y2k", "Y2K!", (x, y, z), 0.24, mt, C["fx"], bg="gold", txt="plate", pad_x=0.08, pad_z=0.06)
     pop(objs, 57, dur=7)
 
 def extra_S7(sc, sh, n, C, mt):
@@ -552,7 +552,17 @@ def extra_S10b(sc, sh, n, C, mt):
         objs = [box("s10b_tk%d" % i, (0.04 + dx, 0.02 + rnd.uniform(-0.01, 0.01), z), (0.46, 0.30, 0.05), mt["gold"], rot=(0, 0, rz), bevel=0.02, c=C_FX),
                 box("s10b_tk%d_l" % i, (0.04 + dx - 0.10, 0.02 - 0.15, z), (0.2, 0.012, 0.028), mt["plate"], rot=(0, 0, rz), c=C_FX)]
         pop(objs, f, dur=5, over=1.10)
-    tk = sign("s10b_top", "1,000 MILES", (0.04, 0.0, 2.44), 0.115, mt, C_FX, bg="gold", txt="plate", pad_x=0.05, pad_z=0.04)
+        # drop-in: each ticket lands from above onto the tower top
+        for o in objs:
+            ox, oy, oz = o.location
+            o.location = (ox, oy, oz + 0.55); o.keyframe_insert("location", frame=f - 1)
+            o.location = (ox, oy, oz + 0.22); o.keyframe_insert("location", frame=f)
+            o.location = (ox, oy, oz + 0.04); o.keyframe_insert("location", frame=f + 2)
+            o.location = (ox, oy, oz); o.keyframe_insert("location", frame=f + 4)
+            for fc in fcurves_of(o):
+                if fc.data_path == "location":
+                    for kp in fc.keyframe_points: kp.interpolation = "LINEAR"
+    tk = sign("s10b_top", "1,000 MILES", (0.04, 0.0, 2.92), 0.14, mt, C_FX, bg="gold", txt="plate", pad_x=0.06, pad_z=0.04)
     pop(tk, 62, dur=8)
 
 
