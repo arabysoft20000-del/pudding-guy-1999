@@ -23,10 +23,10 @@ def shot(**kw):
 
 # ---- S1 market hook: 0.00-4.94 s, global frames 1..148
 shot(id="S1", set="market", f0=1, f1=148,
-     cam=dict(loc=(0.26, -7.0, 1.68), tgt=(0.27, 0.6, 0.52), lens=37.5, push=0.0011, keys=[]),
+     cam=dict(loc=(0.26, -7.6, 1.68), tgt=(0.26, 0.6, 0.52), lens=37.5, push=0.0011, keys=[]),
      actors=[
-         A("engineer", -0.55, 0.20, 2.02, [(0, "toss1"), (5, "toss2"), (9, "toss1"), (14, "toss2"), (18, "toss1"), (23, "toss2"), (27, "toss1"), (32, "toss2"), (36, "toss1"), (41, "toss2"), (45, "toss1"), (50, "toss2"), (54, "toss1"), (59, "toss2"), (63, "toss1"), (68, "toss2"), (74, "hold"), (82, "hold_l"), (88, "toss1"), (92, "toss2"), (96, "hold"), (102, "hold_l"), (107, "shrug"), (114, "hold"), (120, "hold_l"), (126, "shrug"), (132, "proud"), (138, "hold"), (143, "toss1")]),
-         A("cashier", 1.12, -0.35, 1.90, [(0, "flat"), (8, "flat2"), (16, "flat"), (24, "flat2"), (32, "flat"), (40, "flat2"), (48, "flat"), (56, "flat2"), (64, "flat"), (72, "flat2"), (80, "flat"), (88, "flat2"), (96, "flat"), (104, "flat2"), (112, "flat"), (120, "flat2"), (128, "flat"), (134, "point_r"), (142, "flat"), (146, "flat2")]),
+         A("engineer", -0.50, 0.20, 2.02, [(0, "toss1"), (5, "toss2"), (9, "toss1"), (14, "toss2"), (18, "toss1"), (23, "toss2"), (27, "toss1"), (32, "toss2"), (36, "toss1"), (41, "toss2"), (45, "toss1"), (50, "toss2"), (54, "toss1"), (59, "toss2"), (63, "toss1"), (68, "toss2"), (74, "hold"), (82, "hold_l"), (88, "toss1"), (92, "toss2"), (96, "hold"), (102, "hold_l"), (107, "shrug"), (114, "hold"), (120, "hold_l"), (126, "shrug"), (132, "proud"), (138, "hold"), (143, "toss1")]),
+         A("cashier", 1.08, -0.35, 1.90, [(0, "flat"), (8, "flat2"), (16, "flat"), (24, "flat2"), (32, "flat"), (40, "flat2"), (48, "flat"), (56, "flat2"), (64, "flat"), (72, "flat2"), (80, "flat"), (88, "flat2"), (96, "flat"), (104, "flat2"), (112, "flat"), (120, "flat2"), (128, "flat"), (134, "point_r"), (142, "flat"), (146, "flat2")]),
      ])
 
 # ---- S2 market "1999 / ten branches": 4.94-9.50 s, global 149..285 (137 f)
@@ -178,16 +178,16 @@ shot(id="S12", set="charity", f0=1349, f1=1500,
 
 # ---- S13 market payoff + loop: 50.00-54.29 s, global 1501..1629 (129 f)
 shot(id="S13", set="market", f0=1501, f1=1629,
-     cam=dict(loc=(0.26, -7.0, 1.68), tgt=(0.27, 0.6, 0.52), lens=33.5, push=0.0011,
-              keys=[(0, (0.26, -7.0, 1.68), (0.27, 0.6, 0.54), 33.5),
-                    (10, (0.04, -6.5, 1.68), (0.05, 0.6, 0.62), 39.5),
-                    (32, (0.04, -6.5, 1.68), (0.05, 0.6, 0.62), 38.4),
-                    (48, (0.04, -6.5, 1.68), (0.05, 0.6, 0.62), 38.4),
-                    (80, (0.26, -7.0, 1.68), (0.27, 0.6, 0.60), 33.4),
-                    (128, (0.26, -7.0, 1.68), (0.27, 0.6, 0.52), 32.56)]),
+     cam=dict(loc=(0.26, -7.6, 1.68), tgt=(0.26, 0.6, 0.52), lens=33.5, push=0.0011,
+              keys=[(0, (0.26, -7.6, 1.68), (0.26, 0.6, 0.54), 33.5),
+                    (10, (0.04, -7.0, 1.68), (0.05, 0.6, 0.62), 39.5),
+                    (32, (0.04, -7.0, 1.68), (0.05, 0.6, 0.62), 38.4),
+                    (48, (0.04, -7.0, 1.68), (0.05, 0.6, 0.62), 38.4),
+                    (80, (0.26, -7.6, 1.68), (0.26, 0.6, 0.60), 33.4),
+                    (128, (0.26, -7.6, 1.68), (0.26, 0.6, 0.52), 32.56)]),
      actors=[
-         A("engineer", -0.55, 0.20, 2.02, [(0, "hold_ticket"), (8, "hold_ticket2"), (16, "cheer"), (24, "hold_ticket"), (32, "hold_ticket2"), (40, "cheer2"), (48, "hold_ticket"), (56, "proud"), (64, "hold"), (72, "hold_l"), (80, "proud"), (86, "proud2"), (92, "toss1"), (97, "toss2"), (102, "toss1"), (107, "toss2"), (112, "toss1"), (117, "toss2"), (122, "toss1"), (126, "toss1")]),
-         A("cashier", 1.12, -0.35, 1.90, [(0, "laugh1"), (8, "cheer"), (16, "cheer2"), (24, "laugh1"), (32, "cheer"), (40, "cheer2"), (48, "laugh1"), (56, "proud"), (64, "proud2"), (72, "laugh1"), (80, "proud"), (86, "flat"), (92, "flat2"), (100, "flat"), (108, "flat2"), (116, "flat"), (122, "flat2"), (126, "flat")]),
+         A("engineer", -0.50, 0.20, 2.02, [(0, "hold_ticket"), (8, "hold_ticket2"), (16, "cheer"), (24, "hold_ticket"), (32, "hold_ticket2"), (40, "cheer2"), (48, "hold_ticket"), (56, "proud"), (64, "hold"), (72, "hold_l"), (80, "proud"), (86, "proud2"), (92, "toss1"), (97, "toss2"), (102, "toss1"), (107, "toss2"), (112, "toss1"), (117, "toss2"), (122, "toss1"), (126, "toss1")]),
+         A("cashier", 1.08, -0.35, 1.90, [(0, "laugh1"), (8, "cheer"), (16, "cheer2"), (24, "laugh1"), (32, "cheer"), (40, "cheer2"), (48, "laugh1"), (56, "proud"), (64, "proud2"), (72, "laugh1"), (80, "proud"), (86, "flat"), (92, "flat2"), (100, "flat"), (108, "flat2"), (116, "flat"), (122, "flat2"), (126, "flat")]),
      ])
 
 SHOT_BY_ID = {s["id"]: s for s in SHOTS}
@@ -332,9 +332,14 @@ def sheet_strip(name, loc, size, mat, coll, rot=(0, 0, 0)):
     return box(name, loc, size, mat, rot=rot, c=coll)
 
 # ---------------------------------------------------------------- per-shot extras
+def shift_cart(sc, dx, dy):
+    for ob in sc.objects:
+        if ob.name.startswith("cart_"):
+            ob.location.x += dx; ob.location.y += dy
+
 def extra_S1(sc, sh, n, C, mt):
     """full heap + flying/bouncing cups"""
-    C_P = C["objetos"]
+    C_P = C["objetos"]; shift_cart(sc, 0.44, 0.44)
     layers = heap_layers("heapS1", 0.50, 0.74, 0.56, 1.80, c=C_P, seed=5, spacing=0.20, cup_r=0.10, cup_h=0.14, layer_h=0.128, density=0.88)
     # flying cups: from hand to top of heap, then vanish
     rnd = random.Random(3)
@@ -361,7 +366,7 @@ def extra_S1(sc, sh, n, C, mt):
         g.key(keys, hide=(max(0, fs), f1 + 13))
 
 def extra_S2(sc, sh, n, C, mt):
-    C_FX = C["fx"]
+    C_FX = C["fx"]; shift_cart(sc, 0.54, 1.43)
     s10 = sign("s2_10", "10 BRANCHES", (0.56, 0.95, 2.02), 0.22, mt, C_FX, bg="teal", txt="gold")
     pop(s10, 98, dur=8)
     sOPEN = sign("s2_open", "OPEN", (-0.58, 0.95, 2.06), 0.22, mt, C_FX, bg="green", txt="cream")
@@ -556,7 +561,7 @@ def extra_S12(sc, sh, n, C, mt):
             k += 1
 
 def extra_S13(sc, sh, n, C, mt):
-    C_P = C["objetos"]; C_FX = C["fx"]
+    C_P = C["objetos"]; C_FX = C["fx"]; shift_cart(sc, 0.44, 0.44)
     layers = heap_layers("heapS13", 0.50, 0.74, 0.56, 1.80, c=C_P, seed=5, spacing=0.20, cup_r=0.10, cup_h=0.14, layer_h=0.128, density=0.88)
     t1 = sign("s13_miles", "1.25M MILES", (-0.42, 0.38, 2.40), 0.24, mt, C_FX, bg="gold", txt="plate")
     pop(t1, 18, dur=8, hide_at=98)
