@@ -1,0 +1,1946 @@
+{
+"cashier_cheer": {
+"w": 774,
+"h": 1200,
+"bbox": [
+208,
+393,
+560,
+1169
+],
+"char": "cashier",
+"pose": "cheer"
+},
+"cashier_cheer2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+138,
+394,
+617,
+1169
+],
+"char": "cashier",
+"pose": "cheer2"
+},
+"cashier_count": {
+"w": 774,
+"h": 1200,
+"bbox": [
+246,
+398,
+544,
+1169
+],
+"char": "cashier",
+"pose": "count"
+},
+"cashier_count2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+258,
+401,
+591,
+1169
+],
+"char": "cashier",
+"pose": "count2"
+},
+"cashier_flat": {
+"w": 774,
+"h": 1200,
+"bbox": [
+207,
+392,
+571,
+1169
+],
+"char": "cashier",
+"pose": "flat"
+},
+"cashier_flat2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+212,
+392,
+576,
+1169
+],
+"char": "cashier",
+"pose": "flat2"
+},
+"cashier_hold": {
+"w": 774,
+"h": 1200,
+"bbox": [
+198,
+393,
+570,
+1169
+],
+"char": "cashier",
+"pose": "hold"
+},
+"cashier_hold_l": {
+"w": 774,
+"h": 1200,
+"bbox": [
+206,
+392,
+580,
+1169
+],
+"char": "cashier",
+"pose": "hold_l"
+},
+"cashier_idle": {
+"w": 774,
+"h": 1200,
+"bbox": [
+204,
+392,
+571,
+1169
+],
+"char": "cashier",
+"pose": "idle"
+},
+"cashier_idle2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+202,
+392,
+569,
+1169
+],
+"char": "cashier",
+"pose": "idle2"
+},
+"cashier_idle3": {
+"w": 774,
+"h": 1200,
+"bbox": [
+208,
+393,
+571,
+1169
+],
+"char": "cashier",
+"pose": "idle3"
+},
+"cashier_laugh1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+178,
+394,
+545,
+1169
+],
+"char": "cashier",
+"pose": "laugh1"
+},
+"cashier_point_l": {
+"w": 774,
+"h": 1200,
+"bbox": [
+74,
+393,
+565,
+1169
+],
+"char": "cashier",
+"pose": "point_l"
+},
+"cashier_point_r": {
+"w": 774,
+"h": 1200,
+"bbox": [
+237,
+393,
+699,
+1169
+],
+"char": "cashier",
+"pose": "point_r"
+},
+"cashier_proud": {
+"w": 774,
+"h": 1200,
+"bbox": [
+189,
+390,
+562,
+1169
+],
+"char": "cashier",
+"pose": "proud"
+},
+"cashier_proud2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+195,
+395,
+570,
+1169
+],
+"char": "cashier",
+"pose": "proud2"
+},
+"cashier_question": {
+"w": 774,
+"h": 1200,
+"bbox": [
+219,
+394,
+556,
+1169
+],
+"char": "cashier",
+"pose": "question"
+},
+"cashier_shock": {
+"w": 774,
+"h": 1200,
+"bbox": [
+125,
+392,
+648,
+1169
+],
+"char": "cashier",
+"pose": "shock"
+},
+"cashier_shock2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+159,
+391,
+614,
+1169
+],
+"char": "cashier",
+"pose": "shock2"
+},
+"cashier_shrug": {
+"w": 774,
+"h": 1200,
+"bbox": [
+116,
+393,
+657,
+1169
+],
+"char": "cashier",
+"pose": "shrug"
+},
+"cashier_talk1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+205,
+393,
+611,
+1169
+],
+"char": "cashier",
+"pose": "talk1"
+},
+"cashier_talk2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+151,
+393,
+581,
+1169
+],
+"char": "cashier",
+"pose": "talk2"
+},
+"cashier_talk3": {
+"w": 774,
+"h": 1200,
+"bbox": [
+212,
+394,
+569,
+1169
+],
+"char": "cashier",
+"pose": "talk3"
+},
+"cashier_wait": {
+"w": 774,
+"h": 1200,
+"bbox": [
+205,
+392,
+538,
+1169
+],
+"char": "cashier",
+"pose": "wait"
+},
+"charity1_cheer": {
+"w": 774,
+"h": 1200,
+"bbox": [
+214,
+418,
+556,
+1169
+],
+"char": "charity1",
+"pose": "cheer"
+},
+"charity1_cheer2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+138,
+419,
+614,
+1169
+],
+"char": "charity1",
+"pose": "cheer2"
+},
+"charity1_cut1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+248,
+424,
+569,
+1169
+],
+"char": "charity1",
+"pose": "cut1"
+},
+"charity1_cut2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+247,
+428,
+611,
+1169
+],
+"char": "charity1",
+"pose": "cut2"
+},
+"charity1_handover": {
+"w": 774,
+"h": 1200,
+"bbox": [
+235,
+418,
+616,
+1169
+],
+"char": "charity1",
+"pose": "handover"
+},
+"charity1_hold": {
+"w": 774,
+"h": 1200,
+"bbox": [
+196,
+418,
+570,
+1169
+],
+"char": "charity1",
+"pose": "hold"
+},
+"charity1_hold_l": {
+"w": 774,
+"h": 1200,
+"bbox": [
+206,
+417,
+588,
+1169
+],
+"char": "charity1",
+"pose": "hold_l"
+},
+"charity1_idle": {
+"w": 774,
+"h": 1200,
+"bbox": [
+202,
+417,
+579,
+1169
+],
+"char": "charity1",
+"pose": "idle"
+},
+"charity1_idle2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+200,
+417,
+578,
+1169
+],
+"char": "charity1",
+"pose": "idle2"
+},
+"charity1_idle3": {
+"w": 774,
+"h": 1200,
+"bbox": [
+206,
+418,
+578,
+1169
+],
+"char": "charity1",
+"pose": "idle3"
+},
+"charity1_laugh1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+185,
+419,
+552,
+1169
+],
+"char": "charity1",
+"pose": "laugh1"
+},
+"charity1_point_l": {
+"w": 774,
+"h": 1200,
+"bbox": [
+74,
+418,
+572,
+1169
+],
+"char": "charity1",
+"pose": "point_l"
+},
+"charity1_proud": {
+"w": 774,
+"h": 1200,
+"bbox": [
+191,
+415,
+567,
+1169
+],
+"char": "charity1",
+"pose": "proud"
+},
+"charity1_proud2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+195,
+420,
+576,
+1169
+],
+"char": "charity1",
+"pose": "proud2"
+},
+"charity1_shock": {
+"w": 774,
+"h": 1200,
+"bbox": [
+125,
+417,
+648,
+1169
+],
+"char": "charity1",
+"pose": "shock"
+},
+"charity1_shrug": {
+"w": 774,
+"h": 1200,
+"bbox": [
+116,
+418,
+657,
+1169
+],
+"char": "charity1",
+"pose": "shrug"
+},
+"charity1_talk1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+203,
+418,
+611,
+1169
+],
+"char": "charity1",
+"pose": "talk1"
+},
+"charity1_talk2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+151,
+417,
+588,
+1169
+],
+"char": "charity1",
+"pose": "talk2"
+},
+"charity1_wait": {
+"w": 774,
+"h": 1200,
+"bbox": [
+203,
+417,
+540,
+1169
+],
+"char": "charity1",
+"pose": "wait"
+},
+"charity2_cheer": {
+"w": 774,
+"h": 1200,
+"bbox": [
+205,
+374,
+568,
+1170
+],
+"char": "charity2",
+"pose": "cheer"
+},
+"charity2_cheer2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+138,
+375,
+628,
+1170
+],
+"char": "charity2",
+"pose": "cheer2"
+},
+"charity2_cut1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+226,
+379,
+617,
+1170
+],
+"char": "charity2",
+"pose": "cut1"
+},
+"charity2_cut2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+228,
+383,
+627,
+1170
+],
+"char": "charity2",
+"pose": "cut2"
+},
+"charity2_handover": {
+"w": 774,
+"h": 1200,
+"bbox": [
+218,
+374,
+616,
+1170
+],
+"char": "charity2",
+"pose": "handover"
+},
+"charity2_hold": {
+"w": 774,
+"h": 1200,
+"bbox": [
+195,
+374,
+570,
+1170
+],
+"char": "charity2",
+"pose": "hold"
+},
+"charity2_hold_l": {
+"w": 774,
+"h": 1200,
+"bbox": [
+206,
+373,
+584,
+1170
+],
+"char": "charity2",
+"pose": "hold_l"
+},
+"charity2_idle": {
+"w": 774,
+"h": 1200,
+"bbox": [
+202,
+373,
+574,
+1170
+],
+"char": "charity2",
+"pose": "idle"
+},
+"charity2_idle2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+201,
+373,
+569,
+1170
+],
+"char": "charity2",
+"pose": "idle2"
+},
+"charity2_idle3": {
+"w": 774,
+"h": 1200,
+"bbox": [
+208,
+373,
+572,
+1170
+],
+"char": "charity2",
+"pose": "idle3"
+},
+"charity2_laugh1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+165,
+373,
+548,
+1170
+],
+"char": "charity2",
+"pose": "laugh1"
+},
+"charity2_point_l": {
+"w": 774,
+"h": 1200,
+"bbox": [
+74,
+374,
+595,
+1170
+],
+"char": "charity2",
+"pose": "point_l"
+},
+"charity2_proud": {
+"w": 774,
+"h": 1200,
+"bbox": [
+181,
+371,
+567,
+1170
+],
+"char": "charity2",
+"pose": "proud"
+},
+"charity2_proud2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+189,
+376,
+575,
+1170
+],
+"char": "charity2",
+"pose": "proud2"
+},
+"charity2_shock": {
+"w": 774,
+"h": 1200,
+"bbox": [
+125,
+373,
+648,
+1170
+],
+"char": "charity2",
+"pose": "shock"
+},
+"charity2_shrug": {
+"w": 774,
+"h": 1200,
+"bbox": [
+116,
+373,
+657,
+1170
+],
+"char": "charity2",
+"pose": "shrug"
+},
+"charity2_talk1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+202,
+373,
+612,
+1170
+],
+"char": "charity2",
+"pose": "talk1"
+},
+"charity2_talk2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+151,
+373,
+586,
+1170
+],
+"char": "charity2",
+"pose": "talk2"
+},
+"charity2_wait": {
+"w": 774,
+"h": 1200,
+"bbox": [
+201,
+373,
+582,
+1170
+],
+"char": "charity2",
+"pose": "wait"
+},
+"engineer_cheer": {
+"w": 774,
+"h": 1200,
+"bbox": [
+205,
+432,
+568,
+1169
+],
+"char": "engineer",
+"pose": "cheer"
+},
+"engineer_cheer2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+138,
+435,
+627,
+1169
+],
+"char": "engineer",
+"pose": "cheer2"
+},
+"engineer_count": {
+"w": 774,
+"h": 1200,
+"bbox": [
+246,
+438,
+553,
+1169
+],
+"char": "engineer",
+"pose": "count"
+},
+"engineer_count2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+258,
+440,
+596,
+1169
+],
+"char": "engineer",
+"pose": "count2"
+},
+"engineer_cut1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+233,
+439,
+576,
+1169
+],
+"char": "engineer",
+"pose": "cut1"
+},
+"engineer_cut2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+234,
+442,
+609,
+1169
+],
+"char": "engineer",
+"pose": "cut2"
+},
+"engineer_flat": {
+"w": 774,
+"h": 1200,
+"bbox": [
+206,
+432,
+573,
+1169
+],
+"char": "engineer",
+"pose": "flat"
+},
+"engineer_flat2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+211,
+432,
+578,
+1169
+],
+"char": "engineer",
+"pose": "flat2"
+},
+"engineer_handover": {
+"w": 774,
+"h": 1200,
+"bbox": [
+224,
+433,
+616,
+1169
+],
+"char": "engineer",
+"pose": "handover"
+},
+"engineer_hold": {
+"w": 774,
+"h": 1200,
+"bbox": [
+196,
+433,
+570,
+1169
+],
+"char": "engineer",
+"pose": "hold"
+},
+"engineer_hold_barcode": {
+"w": 774,
+"h": 1200,
+"bbox": [
+206,
+432,
+596,
+1169
+],
+"char": "engineer",
+"pose": "hold_barcode"
+},
+"engineer_hold_l": {
+"w": 774,
+"h": 1200,
+"bbox": [
+206,
+432,
+583,
+1169
+],
+"char": "engineer",
+"pose": "hold_l"
+},
+"engineer_hold_receipt": {
+"w": 774,
+"h": 1200,
+"bbox": [
+209,
+432,
+604,
+1169
+],
+"char": "engineer",
+"pose": "hold_receipt"
+},
+"engineer_hold_receipt2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+212,
+432,
+628,
+1169
+],
+"char": "engineer",
+"pose": "hold_receipt2"
+},
+"engineer_hold_ticket": {
+"w": 774,
+"h": 1200,
+"bbox": [
+195,
+433,
+638,
+1169
+],
+"char": "engineer",
+"pose": "hold_ticket"
+},
+"engineer_hold_ticket2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+197,
+432,
+621,
+1169
+],
+"char": "engineer",
+"pose": "hold_ticket2"
+},
+"engineer_idle": {
+"w": 774,
+"h": 1200,
+"bbox": [
+202,
+432,
+573,
+1169
+],
+"char": "engineer",
+"pose": "idle"
+},
+"engineer_idle2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+201,
+432,
+571,
+1169
+],
+"char": "engineer",
+"pose": "idle2"
+},
+"engineer_idle3": {
+"w": 774,
+"h": 1200,
+"bbox": [
+207,
+432,
+573,
+1169
+],
+"char": "engineer",
+"pose": "idle3"
+},
+"engineer_panic1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+224,
+436,
+548,
+1169
+],
+"char": "engineer",
+"pose": "panic1"
+},
+"engineer_panic2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+241,
+438,
+565,
+1169
+],
+"char": "engineer",
+"pose": "panic2"
+},
+"engineer_panic3": {
+"w": 774,
+"h": 1200,
+"bbox": [
+210,
+435,
+573,
+1169
+],
+"char": "engineer",
+"pose": "panic3"
+},
+"engineer_point_l": {
+"w": 774,
+"h": 1200,
+"bbox": [
+74,
+432,
+568,
+1169
+],
+"char": "engineer",
+"pose": "point_l"
+},
+"engineer_point_r": {
+"w": 774,
+"h": 1200,
+"bbox": [
+235,
+432,
+699,
+1169
+],
+"char": "engineer",
+"pose": "point_r"
+},
+"engineer_point_r2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+229,
+432,
+680,
+1169
+],
+"char": "engineer",
+"pose": "point_r2"
+},
+"engineer_proud": {
+"w": 774,
+"h": 1200,
+"bbox": [
+185,
+429,
+566,
+1169
+],
+"char": "engineer",
+"pose": "proud"
+},
+"engineer_proud2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+191,
+435,
+574,
+1169
+],
+"char": "engineer",
+"pose": "proud2"
+},
+"engineer_push": {
+"w": 774,
+"h": 1200,
+"bbox": [
+226,
+442,
+609,
+1169
+],
+"char": "engineer",
+"pose": "push"
+},
+"engineer_push2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+205,
+447,
+623,
+1169
+],
+"char": "engineer",
+"pose": "push2"
+},
+"engineer_question": {
+"w": 774,
+"h": 1200,
+"bbox": [
+217,
+432,
+564,
+1169
+],
+"char": "engineer",
+"pose": "question"
+},
+"engineer_shock": {
+"w": 774,
+"h": 1200,
+"bbox": [
+125,
+432,
+648,
+1169
+],
+"char": "engineer",
+"pose": "shock"
+},
+"engineer_shock2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+159,
+430,
+614,
+1169
+],
+"char": "engineer",
+"pose": "shock2"
+},
+"engineer_shrug": {
+"w": 774,
+"h": 1200,
+"bbox": [
+116,
+432,
+657,
+1169
+],
+"char": "engineer",
+"pose": "shrug"
+},
+"engineer_sweep1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+247,
+434,
+671,
+1169
+],
+"char": "engineer",
+"pose": "sweep1"
+},
+"engineer_sweep2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+184,
+439,
+592,
+1169
+],
+"char": "engineer",
+"pose": "sweep2"
+},
+"engineer_talk1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+203,
+432,
+611,
+1169
+],
+"char": "engineer",
+"pose": "talk1"
+},
+"engineer_talk2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+151,
+432,
+583,
+1169
+],
+"char": "engineer",
+"pose": "talk2"
+},
+"engineer_talk3": {
+"w": 774,
+"h": 1200,
+"bbox": [
+210,
+432,
+569,
+1169
+],
+"char": "engineer",
+"pose": "talk3"
+},
+"engineer_toss1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+210,
+434,
+603,
+1169
+],
+"char": "engineer",
+"pose": "toss1"
+},
+"engineer_toss2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+220,
+435,
+688,
+1169
+],
+"char": "engineer",
+"pose": "toss2"
+},
+"engineer_wait": {
+"w": 774,
+"h": 1200,
+"bbox": [
+202,
+432,
+547,
+1169
+],
+"char": "engineer",
+"pose": "wait"
+},
+"engineer_walk1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+232,
+432,
+603,
+1169
+],
+"char": "engineer",
+"pose": "walk1"
+},
+"engineer_walk2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+208,
+432,
+577,
+1169
+],
+"char": "engineer",
+"pose": "walk2"
+},
+"staff1_cheer": {
+"w": 774,
+"h": 1200,
+"bbox": [
+211,
+405,
+560,
+1170
+],
+"char": "staff1",
+"pose": "cheer"
+},
+"staff1_cheer2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+138,
+406,
+624,
+1170
+],
+"char": "staff1",
+"pose": "cheer2"
+},
+"staff1_hold": {
+"w": 774,
+"h": 1200,
+"bbox": [
+184,
+405,
+570,
+1170
+],
+"char": "staff1",
+"pose": "hold"
+},
+"staff1_hold_l": {
+"w": 774,
+"h": 1200,
+"bbox": [
+206,
+405,
+600,
+1170
+],
+"char": "staff1",
+"pose": "hold_l"
+},
+"staff1_idle": {
+"w": 774,
+"h": 1200,
+"bbox": [
+191,
+404,
+591,
+1170
+],
+"char": "staff1",
+"pose": "idle"
+},
+"staff1_idle2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+189,
+404,
+590,
+1170
+],
+"char": "staff1",
+"pose": "idle2"
+},
+"staff1_idle3": {
+"w": 774,
+"h": 1200,
+"bbox": [
+194,
+404,
+590,
+1170
+],
+"char": "staff1",
+"pose": "idle3"
+},
+"staff1_laugh1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+177,
+404,
+558,
+1170
+],
+"char": "staff1",
+"pose": "laugh1"
+},
+"staff1_laugh2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+179,
+411,
+564,
+1170
+],
+"char": "staff1",
+"pose": "laugh2"
+},
+"staff1_laugh3": {
+"w": 774,
+"h": 1200,
+"bbox": [
+202,
+414,
+576,
+1170
+],
+"char": "staff1",
+"pose": "laugh3"
+},
+"staff1_point_l": {
+"w": 774,
+"h": 1200,
+"bbox": [
+74,
+405,
+594,
+1170
+],
+"char": "staff1",
+"pose": "point_l"
+},
+"staff1_point_r": {
+"w": 774,
+"h": 1200,
+"bbox": [
+223,
+405,
+699,
+1170
+],
+"char": "staff1",
+"pose": "point_r"
+},
+"staff1_proud": {
+"w": 774,
+"h": 1200,
+"bbox": [
+179,
+402,
+580,
+1170
+],
+"char": "staff1",
+"pose": "proud"
+},
+"staff1_proud2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+183,
+407,
+589,
+1170
+],
+"char": "staff1",
+"pose": "proud2"
+},
+"staff1_shock": {
+"w": 774,
+"h": 1200,
+"bbox": [
+125,
+404,
+648,
+1170
+],
+"char": "staff1",
+"pose": "shock"
+},
+"staff1_shrug": {
+"w": 774,
+"h": 1200,
+"bbox": [
+116,
+404,
+657,
+1170
+],
+"char": "staff1",
+"pose": "shrug"
+},
+"staff1_talk1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+191,
+404,
+612,
+1170
+],
+"char": "staff1",
+"pose": "talk1"
+},
+"staff1_talk2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+151,
+405,
+599,
+1170
+],
+"char": "staff1",
+"pose": "talk2"
+},
+"staff1_wait": {
+"w": 774,
+"h": 1200,
+"bbox": [
+192,
+404,
+582,
+1170
+],
+"char": "staff1",
+"pose": "wait"
+},
+"staff2_cheer": {
+"w": 774,
+"h": 1200,
+"bbox": [
+205,
+401,
+568,
+1169
+],
+"char": "staff2",
+"pose": "cheer"
+},
+"staff2_cheer2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+138,
+404,
+635,
+1169
+],
+"char": "staff2",
+"pose": "cheer2"
+},
+"staff2_hold": {
+"w": 774,
+"h": 1200,
+"bbox": [
+213,
+402,
+570,
+1169
+],
+"char": "staff2",
+"pose": "hold"
+},
+"staff2_hold_l": {
+"w": 774,
+"h": 1200,
+"bbox": [
+206,
+400,
+561,
+1169
+],
+"char": "staff2",
+"pose": "hold_l"
+},
+"staff2_idle": {
+"w": 774,
+"h": 1200,
+"bbox": [
+221,
+402,
+550,
+1169
+],
+"char": "staff2",
+"pose": "idle"
+},
+"staff2_idle2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+220,
+401,
+545,
+1169
+],
+"char": "staff2",
+"pose": "idle2"
+},
+"staff2_idle3": {
+"w": 774,
+"h": 1200,
+"bbox": [
+229,
+402,
+551,
+1169
+],
+"char": "staff2",
+"pose": "idle3"
+},
+"staff2_laugh1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+170,
+400,
+535,
+1169
+],
+"char": "staff2",
+"pose": "laugh1"
+},
+"staff2_laugh2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+180,
+409,
+547,
+1169
+],
+"char": "staff2",
+"pose": "laugh2"
+},
+"staff2_laugh3": {
+"w": 774,
+"h": 1200,
+"bbox": [
+195,
+412,
+549,
+1169
+],
+"char": "staff2",
+"pose": "laugh3"
+},
+"staff2_point_l": {
+"w": 774,
+"h": 1200,
+"bbox": [
+75,
+401,
+547,
+1169
+],
+"char": "staff2",
+"pose": "point_l"
+},
+"staff2_point_r": {
+"w": 774,
+"h": 1200,
+"bbox": [
+255,
+402,
+698,
+1169
+],
+"char": "staff2",
+"pose": "point_r"
+},
+"staff2_proud": {
+"w": 774,
+"h": 1200,
+"bbox": [
+194,
+397,
+552,
+1169
+],
+"char": "staff2",
+"pose": "proud"
+},
+"staff2_proud2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+204,
+404,
+558,
+1169
+],
+"char": "staff2",
+"pose": "proud2"
+},
+"staff2_shock": {
+"w": 774,
+"h": 1200,
+"bbox": [
+126,
+402,
+647,
+1169
+],
+"char": "staff2",
+"pose": "shock"
+},
+"staff2_shrug": {
+"w": 774,
+"h": 1200,
+"bbox": [
+117,
+402,
+656,
+1169
+],
+"char": "staff2",
+"pose": "shrug"
+},
+"staff2_talk1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+220,
+402,
+611,
+1169
+],
+"char": "staff2",
+"pose": "talk1"
+},
+"staff2_talk2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+152,
+400,
+563,
+1169
+],
+"char": "staff2",
+"pose": "talk2"
+},
+"staff2_wait": {
+"w": 774,
+"h": 1200,
+"bbox": [
+218,
+401,
+547,
+1169
+],
+"char": "staff2",
+"pose": "wait"
+},
+"staff3_cheer": {
+"w": 774,
+"h": 1200,
+"bbox": [
+218,
+460,
+552,
+1170
+],
+"char": "staff3",
+"pose": "cheer"
+},
+"staff3_cheer2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+146,
+462,
+611,
+1170
+],
+"char": "staff3",
+"pose": "cheer2"
+},
+"staff3_hold": {
+"w": 774,
+"h": 1200,
+"bbox": [
+192,
+460,
+570,
+1170
+],
+"char": "staff3",
+"pose": "hold"
+},
+"staff3_hold_l": {
+"w": 774,
+"h": 1200,
+"bbox": [
+206,
+459,
+597,
+1170
+],
+"char": "staff3",
+"pose": "hold_l"
+},
+"staff3_idle": {
+"w": 774,
+"h": 1200,
+"bbox": [
+198,
+460,
+589,
+1170
+],
+"char": "staff3",
+"pose": "idle"
+},
+"staff3_idle2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+195,
+459,
+588,
+1170
+],
+"char": "staff3",
+"pose": "idle2"
+},
+"staff3_idle3": {
+"w": 774,
+"h": 1200,
+"bbox": [
+201,
+460,
+588,
+1170
+],
+"char": "staff3",
+"pose": "idle3"
+},
+"staff3_laugh1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+189,
+459,
+549,
+1170
+],
+"char": "staff3",
+"pose": "laugh1"
+},
+"staff3_laugh2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+179,
+467,
+509,
+1170
+],
+"char": "staff3",
+"pose": "laugh2"
+},
+"staff3_laugh3": {
+"w": 774,
+"h": 1200,
+"bbox": [
+221,
+472,
+549,
+1170
+],
+"char": "staff3",
+"pose": "laugh3"
+},
+"staff3_point_l": {
+"w": 774,
+"h": 1200,
+"bbox": [
+74,
+459,
+582,
+1170
+],
+"char": "staff3",
+"pose": "point_l"
+},
+"staff3_point_r": {
+"w": 774,
+"h": 1200,
+"bbox": [
+230,
+460,
+699,
+1170
+],
+"char": "staff3",
+"pose": "point_r"
+},
+"staff3_proud": {
+"w": 774,
+"h": 1200,
+"bbox": [
+192,
+456,
+575,
+1170
+],
+"char": "staff3",
+"pose": "proud"
+},
+"staff3_proud2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+194,
+462,
+585,
+1170
+],
+"char": "staff3",
+"pose": "proud2"
+},
+"staff3_shock": {
+"w": 774,
+"h": 1200,
+"bbox": [
+125,
+459,
+648,
+1170
+],
+"char": "staff3",
+"pose": "shock"
+},
+"staff3_shrug": {
+"w": 774,
+"h": 1200,
+"bbox": [
+116,
+460,
+657,
+1170
+],
+"char": "staff3",
+"pose": "shrug"
+},
+"staff3_talk1": {
+"w": 774,
+"h": 1200,
+"bbox": [
+199,
+460,
+612,
+1170
+],
+"char": "staff3",
+"pose": "talk1"
+},
+"staff3_talk2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+151,
+459,
+597,
+1170
+],
+"char": "staff3",
+"pose": "talk2"
+},
+"staff3_wait": {
+"w": 774,
+"h": 1200,
+"bbox": [
+201,
+459,
+541,
+1170
+],
+"char": "staff3",
+"pose": "wait"
+}
+}

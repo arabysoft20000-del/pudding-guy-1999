@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.blend1
+studio/puppets/node_modules/
+work/shots/
+work/cache/
+out/
+frames/
+renders/*.mp4
+renders/*.png
+.preview/

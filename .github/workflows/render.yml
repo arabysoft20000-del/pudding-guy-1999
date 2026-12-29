@@ -1,0 +1,158 @@
+name: render-pudding-guy
+
+# Builds the 54.29 s vertical short (1629 frames, 30 fps) in chunks on public runners,
+# then joins the frames with the narration and the Arabic captions.
+on:
+  workflow_dispatch:
+    inputs:
+      res:
+        description: "Output size WxH (540x960 preview, 1080x1920 final)"
+        default: "1080x1920"
+        required: true
+      spp:
+        description: "Cycles samples per pixel (8 preview, 16 final)"
+        default: "16"
+        required: true
+      chunk:
+        description: "Frames per parallel job"
+        default: "55"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-pudding-${{ github.ref }}-${{ inputs.res }}
+  cancel-in-progress: true
+
+env:
+  RES: ${{ inputs.res }}
+  SPP: ${{ inputs.spp }}
+  CHUNK: ${{ inputs.chunk }}
+  TOTAL: 1629
+
+jobs:
+  plan:
+    name: plan chunks
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      n: ${{ steps.plan.outputs.n }}
+    steps:
+      - id: plan
+        shell: bash
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import os, json, math
+          total = int(os.environ["TOTAL"]); chunk = int(os.environ["CHUNK"])
+          inc = []
+          for i, s in enumerate(range(1, total + 1, chunk)):
+              inc.append({"chunk": i, "start": s, "end": min(total, s + chunk - 1)})
+          print("matrix=" + json.dumps({"include": inc}))
+          print("n=%d" % len(inc))
+          PY
+
+  render:
+    name: frames ${{ matrix.start }}-${{ matrix.end }}
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Blender dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends xz-utils libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libgl1-mesa-dri libsm6 libice6 libxkbcommon0 libgomp1
+
+      - name: Cache Blender 5.2.6
+        id: bcache
+        uses: actions/cache@v4
+        with:
+          path: ~/blender-5.2.6-linux-x64
+          key: blender-5.2.6-linux-x64
+
+      - name: Download Blender 5.2.6
+        if: steps.bcache.outputs.cache-hit != 'true'
+        run: |
+          curl -fsSL -o /tmp/blender.tar.xz https://download.blender.org/release/Blender5.2/blender-5.2.6-linux-x64.tar.xz
+          tar -xJf /tmp/blender.tar.xz -C "$HOME"
+          rm -f /tmp/blender.tar.xz
+          "$HOME/blender-5.2.6-linux-x64/blender" --version | head -2
+
+      - name: Render chunk
+        run: |
+          mkdir -p out
+          "$HOME/blender-5.2.6-linux-x64/blender" -b -P pudding/render_chunk.py -- \
+            range=${{ matrix.start }}-${{ matrix.end }} res=$RES spp=$SPP out=out > render.log 2>&1 || { tail -60 render.log; exit 1; }
+          grep -E "BUILT|FRAME|DONE" render.log | tail -8
+          echo "rendered: $(ls out/f_*.png | wc -l) frames"
+
+      - name: Upload frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.chunk }}
+          path: out/f_*.png
+          if-no-files-found: error
+          retention-days: 2
+          compression-level: 0
+
+  mux:
+    name: mux video + voice + captions
+    needs: render
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ffmpeg + fontconfig
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg fontconfig fonts-dejavu-core
+          mkdir -p "$HOME/.fonts" && cp assets/Cairo.ttf "$HOME/.fonts/" && fc-cache -f >/dev/null
+
+      - name: Download all frames
+        uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          path: frames
+          merge-multiple: true
+
+      - name: Check frames + build captions
+        run: |
+          n=$(ls frames/f_*.png | wc -l); echo "frames=$n"; test "$n" -eq "$TOTAL"
+          python3 - <<'PY'
+          import os, glob
+          miss=[f for f in range(1,1630) if not os.path.exists("frames/f_%05d.png" % f)]
+          print("missing", len(miss), miss[:10]); assert not miss
+          PY
+          python3 pudding/captions.py captions.ass
+
+      - name: Encode, mux audio and captions
+        run: |
+          mkdir -p deliver
+          ffmpeg -y -hide_banner -loglevel warning -framerate 30 -i frames/f_%05d.png -i assets/voice.wav \
+            -filter_complex "[0:v]ass=captions.ass[v]" -map "[v]" -map 1:a \
+            -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -r 30 \
+            -c:a aac -b:a 160k -ar 44100 -t 54.30 -movflags +faststart \
+            deliver/pudding_guy_$RES.mp4
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate,nb_frames -of default=nw=1 deliver/pudding_guy_$RES.mp4
+
+      - name: Contact sheets (all frames + hook)
+        run: |
+          ffmpeg -y -hide_banner -loglevel error -i deliver/pudding_guy_$RES.mp4 \
+            -vf "select='not(mod(n,120))',scale=270:480,tile=7x2" -frames:v 1 -q:v 3 deliver/contact_all.jpg
+          ffmpeg -y -hide_banner -loglevel error -i deliver/pudding_guy_$RES.mp4 \
+            -vf "select='lt(n,90)*not(mod(n,10))',scale=270:480,tile=5x2" -frames:v 1 -q:v 3 deliver/contact_hook.jpg
+          ls -la deliver
+
+      - name: Upload video
+        uses: actions/upload-artifact@v4
+        with:
+          name: pudding-guy-${{ inputs.res }}
+          path: deliver/
+          if-no-files-found: error
+          retention-days: 14
