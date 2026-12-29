@@ -22,8 +22,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: render-pudding-${{ github.ref }}-${{ inputs.res }}
-  cancel-in-progress: true
+  group: render-pudding-${{ github.run_id }}
+  cancel-in-progress: false
 
 env:
   RES: ${{ inputs.res }}
