@@ -78,9 +78,24 @@ jobs:
       - name: Download Blender 5.2.6
         if: steps.bcache.outputs.cache-hit != 'true'
         run: |
-          curl -fsSL -o /tmp/blender.tar.xz https://download.blender.org/release/Blender5.2/blender-5.2.6-linux-x64.tar.xz
-          tar -xJf /tmp/blender.tar.xz -C "$HOME"
-          rm -f /tmp/blender.tar.xz
+          set -e
+          f=blender-5.2.6-linux-x64.tar.xz
+          rm -f /tmp/b.tar.xz
+          for u in \
+            "https://ftp.nluug.nl/pub/graphics/blender/release/Blender5.2/$f" \
+            "https://mirrors.ocf.berkeley.edu/blender/release/Blender5.2/$f" \
+            "https://mirror.clarkson.edu/blender/release/Blender5.2/$f" \
+            "https://download.blender.org/release/Blender5.2/$f"; do
+            echo "trying $u"
+            if curl -fL --retry 3 --retry-delay 3 --retry-all-errors -A "Mozilla/5.0 (X11; Linux x86_64)" \
+                 --connect-timeout 25 --max-time 900 -o /tmp/b.tar.xz "$u"; then
+              if tar -tJf /tmp/b.tar.xz >/dev/null 2>&1; then echo "downloaded from $u"; break; fi
+            fi
+            rm -f /tmp/b.tar.xz
+          done
+          test -f /tmp/b.tar.xz
+          tar -xJf /tmp/b.tar.xz -C "$HOME"
+          rm -f /tmp/b.tar.xz
           "$HOME/blender-5.2.6-linux-x64/blender" --version | head -2
 
       - name: Render chunk
