@@ -102,9 +102,11 @@ jobs:
         run: |
           mkdir -p out
           "$HOME/blender-5.2.6-linux-x64/blender" -b -P pudding/render_chunk.py -- \
-            range=${{ matrix.start }}-${{ matrix.end }} res=$RES spp=$SPP out=out > render.log 2>&1 || { tail -60 render.log; exit 1; }
-          grep -E "BUILT|FRAME|DONE" render.log | tail -8
-          echo "rendered: $(ls out/f_*.png | wc -l) frames"
+            range=${{ matrix.start }}-${{ matrix.end }} res=$RES spp=$SPP out=out > render.log 2>&1 || true
+          n=$(ls out/f_*.png 2>/dev/null | wc -l); exp=$(( ${{ matrix.end }} - ${{ matrix.start }} + 1 ))
+          echo "rendered $n / $exp frames"
+          if [ "$n" -ne "$exp" ]; then echo "FAILED: expected $exp frames"; tail -80 render.log; exit 1; fi
+          grep -E "BUILT|FRAME|DONE" render.log | tail -6
 
       - name: Upload frames
         uses: actions/upload-artifact@v4
