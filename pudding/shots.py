@@ -39,9 +39,8 @@ shot(id="S2", set="market", f0=149, f1=285,
                     (96, (0.38, -6.3, 1.66), (0.40, 0.6, 0.72), 34.5),
                     (122, (0.44, -6.0, 1.66), (0.46, 0.6, 0.74), 35.5)]),
      actors=[
-         A("engineer", -0.68, 0.20, 2.02, [(0, "walk1"), (9, "walk2"), (18, "walk1"), (27, "walk2"), (36, "walk1"), (45, "walk2"), (54, "walk1"), (63, "walk2"), (72, "walk1"), (81, "walk2"), (90, "walk1"), (100, "point_r"), (108, "proud2"), (116, "point_r2"), (124, "proud"), (131, "hold")],
-           move=[(0, -0.68, 0.20), (22, -0.68, 0.20), (98, 0.30, 0.20), (137, 0.30, 0.20)]),
-         A("cashier", 1.24, 0.45, 1.90, [(0, "idle"), (8, "idle2"), (16, "hold"), (26, "flat"), (34, "flat2"), (42, "question"), (50, "hold_l"), (58, "flat"), (66, "question"), (74, "shock"), (82, "flat"), (90, "idle2"), (98, "hold"), (106, "flat2"), (116, "idle"), (124, "question"), (132, "hold")]),
+         A("engineer", -0.68, 0.20, 2.02, [[(0, "walk1"), (9, "walk2"), (18, "walk1"), (27, "walk2"), (36, "walk1"), (45, "walk2"), (54, "walk1"), (63, "walk2"), (72, "walk1"), (81, "walk2"), (88, "walk1"), (94, "walk2"), (100, "point_r"), (108, "proud2"), (116, "point_r2"), (124, "proud"), (131, "hold")]]),
+         A("cashier", 1.24, 0.45, 1.90, [[(0, "idle"), (8, "idle2"), (16, "hold_l"), (21, "hold"), (26, "flat"), (34, "flat2"), (42, "question"), (50, "hold_l"), (58, "flat"), (66, "question"), (74, "shock"), (82, "flat"), (90, "idle2"), (98, "hold"), (106, "flat2"), (111, "question"), (116, "idle"), (124, "question"), (132, "hold")]]),
      ])
 
 # ---- S3 market clearing shelves: 9.50-11.86 s, global 286..356 (71 f)
@@ -52,7 +51,7 @@ shot(id="S3", set="market", f0=286, f1=356,
                     (44, (0.10, -2.7, 1.62), (0.55, 2.3, 0.84), 31.0),
                     (64, (0.28, -2.5, 1.62), (0.62, 2.3, 0.90), 32.0)]),
      actors=[
-         A("engineer", 0.15, 2.30, 2.00, [(0, "sweep1"), (10, "sweep2"), (18, "sweep1"), (26, "sweep2"), (34, "sweep1"), (42, "sweep2"), (50, "sweep1"), (56, "sweep2"), (62, "proud"), (68, "proud2")]),
+         A("engineer", 0.15, 2.30, 2.00, [[(0, "sweep2"), (8, "sweep1"), (16, "sweep2"), (24, "sweep1"), (32, "sweep2"), (40, "sweep1"), (48, "sweep2"), (54, "sweep1"), (60, "proud"), (64, "proud2"), (68, "proud")]]),
      ])
 
 # ---- S4 garage: 11.86-14.18 s, global 357..425 (69 f)
@@ -73,7 +72,7 @@ shot(id="S5", set="checkout", f0=426, f1=523,
                     (84, (0.04, -4.1, 1.74), (0.04, 0.85, 1.08), 26.5)]),
      actors=[
          A("cashier", 0.55, 0.85, 1.92, [(0, "idle2"), (8, "talk1"), (16, "talk2"), (24, "talk3"), (32, "talk2"), (40, "talk1"), (46, "question"), (54, "talk3"), (62, "question"), (70, "shrug"), (78, "talk2"), (86, "question"), (92, "hold")]),
-         A("engineer", -0.55, 0.82, 2.00, [(0, "idle"), (10, "idle2"), (22, "flat"), (34, "idle3"), (46, "flat2"), (58, "idle"), (70, "shock"), (80, "flat"), (90, "shrug")]),
+         A("engineer", -0.55, 0.82, 2.00, [[(0, "idle"), (6, "idle2"), (12, "idle3"), (18, "idle"), (24, "flat"), (32, "flat2"), (40, "idle2"), (46, "flat"), (54, "flat2"), (60, "idle"), (66, "idle3"), (70, "shock"), (76, "shock2"), (80, "flat"), (86, "flat2")]]),
      ])
 
 # ---- S6 checkout cold reply: 17.42-20.48 s, global 524..614 (91 f)
@@ -84,8 +83,8 @@ shot(id="S6", set="checkout", f0=524, f1=614,
                     (52, (-0.18, -3.78, 1.74), (-0.22, 0.85, 1.12), 28.5),
                     (76, (0.12, -3.95, 1.74), (0.18, 0.85, 1.08), 28.5)]),
      actors=[
-         A("engineer", -0.55, 0.82, 2.00, [(0, "flat"), (8, "flat2"), (18, "flat"), (28, "flat2"), (38, "flat"), (48, "flat2"), (58, "flat"), (68, "flat2"), (78, "flat"), (86, "flat2")]),
-         A("cashier", 0.55, 0.85, 1.92, [(0, "question"), (10, "idle2"), (20, "hold"), (30, "question"), (42, "hold"), (52, "idle"), (60, "hold"), (66, "shock"), (72, "shock2"), (80, "shock"), (86, "shock2")]),
+         A("engineer", -0.55, 0.82, 2.00, [[(0, "flat"), (6, "flat2"), (12, "flat"), (18, "flat2"), (24, "flat"), (30, "flat2"), (36, "flat"), (42, "flat2"), (48, "flat"), (54, "flat2"), (60, "flat"), (66, "flat2"), (72, "flat"), (78, "flat2"), (84, "flat")]]),
+         A("cashier", 0.55, 0.85, 1.92, [[(0, "question"), (6, "idle2"), (12, "hold"), (18, "question"), (24, "idle"), (30, "hold"), (36, "question"), (42, "idle2"), (48, "hold_l"), (54, "question"), (60, "hold"), (64, "shock"), (70, "shock2"), (76, "shock"), (82, "shock2"), (88, "shock")]]),
      ])
 
 # ---- S7 office staff laugh + name: 20.48-24.54 s, global 615..736 (122 f)
@@ -100,7 +99,7 @@ shot(id="S7", set="office", f0=615, f1=736,
      actors=[
          A("staff1", -2.88, 0.92, 1.86, [(0, "laugh1"), (5, "laugh2"), (10, "laugh3"), (15, "laugh1"), (20, "laugh2"), (25, "laugh3"), (30, "laugh1"), (35, "laugh2"), (40, "laugh3"), (45, "laugh1"), (50, "laugh2"), (55, "laugh3"), (60, "laugh1"), (66, "laugh2"), (72, "idle2"), (80, "talk2"), (90, "idle"), (96, "shock"), (104, "shock"), (112, "idle"), (120, "shock")]),
          A("staff2", -2.08, 0.95, 1.80, [(0, "laugh2"), (5, "laugh3"), (10, "laugh1"), (15, "laugh2"), (20, "laugh3"), (25, "laugh1"), (30, "laugh2"), (35, "laugh3"), (40, "laugh1"), (45, "laugh2"), (50, "laugh3"), (55, "laugh1"), (60, "laugh2"), (66, "laugh3"), (72, "idle"), (80, "talk1"), (90, "idle2"), (99, "shock"), (107, "shock"), (114, "idle"), (120, "shock")]),
-         A("staff3", -1.28, 0.92, 1.94, [(0, "laugh3"), (5, "laugh1"), (10, "laugh2"), (15, "laugh3"), (20, "laugh1"), (25, "laugh2"), (30, "laugh3"), (35, "laugh1"), (40, "laugh2"), (45, "laugh3"), (50, "laugh1"), (55, "laugh2"), (60, "laugh3"), (66, "laugh1"), (72, "idle"), (80, "talk2"), (90, "idle2"), (103, "shock"), (111, "shock"), (118, "shock")]),
+         A("staff3", -1.28, 0.92, 1.94, [[(0, "laugh3"), (5, "laugh1"), (10, "laugh2"), (15, "laugh3"), (20, "laugh1"), (25, "laugh2"), (30, "laugh3"), (35, "laugh1"), (40, "laugh2"), (45, "laugh3"), (50, "laugh1"), (55, "laugh2"), (60, "laugh3"), (66, "laugh1"), (72, "idle"), (77, "idle2"), (82, "talk2"), (88, "idle"), (94, "shock"), (100, "shock2"), (106, "shock"), (112, "shock2"), (118, "shock")]]),
          A("engineer", -0.50, 0.55, 2.00, [(0, "flat"), (8, "flat2"), (16, "flat"), (24, "flat2"), (32, "proud"), (40, "proud2"), (48, "flat"), (56, "flat2"), (64, "proud"), (72, "proud2"), (78, "flat"), (86, "wait"), (94, "point_r"), (102, "point_r2"), (110, "wait"), (118, "proud")]),
      ])
 
@@ -112,8 +111,8 @@ shot(id="S8", set="office", f0=737, f1=855,
                     (60, (-0.24, -4.25, 1.68), (-0.28, 0.85, 1.04), 28.0),
                     (86, (0.10, -4.45, 1.68), (0.10, 0.85, 1.06), 27.5)]),
      actors=[
-         A("engineer", -0.55, 0.75, 2.02, [(0, "hold_receipt"), (10, "hold_receipt2"), (20, "hold_receipt"), (30, "hold_receipt2"), (40, "hold_receipt"), (52, "hold_receipt2"), (62, "hold_receipt"), (72, "shrug"), (82, "hold_receipt"), (92, "wait"), (102, "hold_receipt2"), (112, "hold_receipt")]),
-         A("staff2", 0.55, 0.95, 1.84, [(0, "idle"), (10, "idle2"), (22, "shock"), (32, "talk1"), (42, "talk2"), (52, "shrug"), (62, "idle"), (72, "point_r"), (82, "shrug"), (92, "shock"), (102, "idle2"), (112, "shrug")]),
+         A("engineer", -0.55, 0.75, 2.02, [[(0, "hold_receipt"), (6, "hold_receipt2"), (12, "hold_receipt"), (18, "hold_receipt2"), (24, "hold_receipt"), (30, "hold_receipt2"), (36, "hold_receipt"), (42, "hold_receipt2"), (48, "hold_receipt"), (54, "hold_receipt2"), (60, "hold_receipt"), (66, "hold_receipt2"), (72, "shrug"), (78, "hold_receipt"), (84, "hold_receipt2"), (90, "wait"), (96, "hold_receipt"), (102, "hold_receipt2"), (108, "hold_receipt"), (114, "hold_receipt2")]]),
+         A("staff2", 0.55, 0.95, 1.84, [[(0, "idle"), (6, "idle2"), (12, "idle3"), (18, "idle"), (24, "shock"), (28, "shock2"), (32, "talk1"), (38, "talk2"), (44, "talk1"), (48, "talk2"), (52, "shrug"), (58, "idle"), (64, "idle2"), (70, "point_r"), (76, "shrug"), (82, "idle"), (88, "shock"), (92, "shock2"), (98, "idle"), (104, "shrug"), (110, "idle2")]]),
      ])
 
 # ---- S9 office whiteboard offer: 28.50-34.00 s, global 856..1021 (166 f)
@@ -126,8 +125,8 @@ shot(id="S9", set="office", f0=856, f1=1021,
                     (92, (2.10, -4.62, 1.63), (2.14, 2.4, 1.06), 27.3),
                     (116, (2.18, -4.55, 1.64), (2.22, 2.45, 1.08), 28.2)]),
      actors=[
-         A("engineer", 1.02, 2.30, 2.00, [(0, "point_r"), (12, "hold_barcode"), (26, "point_r"), (40, "hold_barcode"), (54, "point_r"), (68, "proud"), (82, "hold_barcode"), (96, "point_r2"), (110, "cheer"), (124, "proud2"), (138, "hold_barcode"), (150, "cheer2"), (158, "proud")]),
-         A("staff1", 3.28, 2.35, 1.88, [(0, "idle"), (10, "idle2"), (20, "point_l"), (34, "idle2"), (48, "talk1"), (62, "point_l"), (78, "proud"), (94, "idle"), (108, "proud2"), (122, "cheer"), (136, "idle2"), (148, "proud"), (156, "wait")]),
+         A("engineer", 1.02, 2.30, 2.00, [[(0, "point_r"), (8, "hold_barcode"), (16, "point_r2"), (24, "hold_barcode"), (32, "point_r"), (40, "proud"), (48, "hold_barcode"), (56, "point_r2"), (62, "proud2"), (68, "cheer"), (76, "hold_barcode"), (84, "proud"), (92, "point_r"), (100, "cheer2"), (108, "proud2"), (118, "hold_barcode"), (126, "cheer"), (134, "proud"), (142, "cheer2"), (150, "point_r"), (158, "proud")]]),
+         A("staff1", 3.28, 2.35, 1.88, [[(0, "idle"), (7, "idle2"), (14, "point_l"), (21, "idle"), (28, "talk1"), (35, "point_l"), (42, "proud"), (49, "talk2"), (56, "point_l"), (63, "idle2"), (70, "proud2"), (77, "cheer"), (84, "idle"), (91, "point_l"), (98, "talk1"), (105, "cheer2"), (112, "proud"), (119, "wait"), (126, "cheer"), (133, "wait"), (140, "proud2"), (148, "cheer2"), (156, "wait")]]),
      ])
 
 # ---- S10a checkout counting: 34.00-38.76 s, global 1022..1163 (142 f)
@@ -139,7 +138,7 @@ shot(id="S10a", set="checkout", f0=1022, f1=1163,
                     (122, (0.22, -3.9, 1.74), (0.26, 0.85, 1.10), 26.5)]),
      actors=[
          A("engineer", -0.55, 0.82, 2.00, [(0, "count"), (8, "count2"), (17, "count"), (26, "count2"), (35, "count"), (44, "count2"), (53, "count"), (62, "count2"), (71, "count"), (80, "count2"), (89, "count"), (98, "count2"), (107, "count"), (116, "count2"), (126, "proud"), (134, "hold_l")]),
-         A("cashier", 0.58, 0.85, 1.92, [(0, "idle2"), (10, "idle"), (20, "count"), (30, "count2"), (40, "count"), (50, "count2"), (60, "count"), (72, "question"), (82, "hold"), (92, "count2"), (104, "question"), (112, "shock"), (122, "shock2"), (132, "hold"), (138, "question")]),
+         A("cashier", 0.58, 0.85, 1.92, [[(0, "idle2"), (6, "idle"), (12, "count"), (20, "count2"), (28, "count"), (36, "count2"), (44, "count"), (52, "count2"), (60, "count"), (66, "question"), (72, "hold"), (78, "count2"), (84, "count"), (90, "question"), (96, "hold"), (102, "question"), (108, "shock"), (114, "shock2"), (120, "shock"), (126, "question"), (132, "hold"), (138, "question")]]),
      ])
 
 # ---- S10b checkout ticket tower: 38.76-41.42 s, global 1164..1243 (80 f)
@@ -148,7 +147,7 @@ shot(id="S10b", set="checkout", f0=1164, f1=1243,
               keys=[(6, (0.10, -4.1, 1.55), (0.10, 0.85, 1.22), 25.5),
                     (32, (0.10, -4.0, 1.42), (0.10, 0.85, 1.62), 26.5)]),
      actors=[
-         A("engineer", -0.50, 0.82, 2.00, [(0, "hold"), (10, "proud"), (20, "hold_l"), (30, "proud2"), (42, "hold"), (54, "cheer"), (64, "proud"), (72, "hold_l")]),
+         A("engineer", -0.50, 0.82, 2.00, [[(0, "hold"), (8, "proud"), (16, "hold_l"), (24, "proud2"), (32, "hold"), (40, "proud"), (48, "cheer"), (56, "proud2"), (64, "cheer2"), (72, "hold_l")]]),
          A("cashier", 0.64, 0.85, 1.92, [(0, "shock"), (6, "shock2"), (14, "hold"), (24, "shock"), (34, "question"), (44, "shock2"), (54, "shock"), (62, "shrug"), (70, "shock2"), (76, "hold_l")]),
      ])
 
@@ -161,7 +160,7 @@ shot(id="S11", set="office", f0=1244, f1=1348,
                     (74, (-2.12, -4.15, 1.68), (-2.08, 0.95, 1.04), 26.5)]),
      actors=[
          A("engineer", -2.55, 0.95, 1.95, [(0, "flat"), (8, "count"), (16, "cut1"), (21, "cut2"), (26, "cut1"), (32, "cut2"), (38, "flat2"), (46, "cut1"), (52, "panic1"), (60, "panic2"), (68, "panic3"), (76, "panic1"), (84, "panic2"), (92, "panic3"), (100, "panic2")]),
-         A("staff2", -1.42, 0.95, 1.84, [(0, "idle"), (10, "idle2"), (22, "shock"), (34, "idle"), (46, "talk1"), (58, "shock"), (70, "idle2"), (82, "shock"), (92, "talk2"), (100, "shock")]),
+         A("staff2", -1.42, 0.95, 1.84, [[(0, "idle"), (8, "idle2"), (15, "shock"), (22, "idle"), (28, "shock2"), (34, "idle2"), (40, "talk1"), (46, "shock"), (52, "talk2"), (58, "idle"), (64, "shock2"), (70, "idle2"), (76, "talk1"), (82, "shock"), (88, "talk2"), (94, "shock2"), (100, "shock")]]),
      ])
 
 # ---- S12 charity: 44.92-50.00 s, global 1349..1500 (152 f)
@@ -172,9 +171,9 @@ shot(id="S12", set="charity", f0=1349, f1=1500,
                     (86, (0.20, -5.25, 1.86), (0.22, 1.0, 1.03), 28.8),
                     (110, (0.16, -5.15, 1.86), (0.18, 1.0, 1.05), 29.6)]),
      actors=[
-         A("engineer", -0.55, 1.05, 1.95, [(0, "proud"), (10, "handover"), (22, "proud2"), (34, "handover"), (46, "proud"), (58, "proud2"), (70, "point_r"), (82, "proud"), (96, "cheer"), (112, "proud2"), (128, "cheer2"), (142, "proud")]),
-         A("charity1", 0.25, 1.05, 1.86, [(0, "idle"), (8, "idle2"), (16, "handover"), (24, "proud"), (32, "cut1"), (38, "cut2"), (44, "cut1"), (50, "cut2"), (56, "cut1"), (62, "cut2"), (68, "cut1"), (74, "cut2"), (82, "cheer"), (94, "proud"), (102, "cut1"), (108, "cut2"), (116, "cheer2"), (128, "proud2"), (140, "cheer"), (146, "laugh1")]),
-         A("charity2", 1.05, 1.05, 1.90, [(0, "idle2"), (10, "hold"), (22, "handover"), (30, "cut1"), (36, "cut2"), (42, "cut1"), (48, "cut2"), (54, "cut1"), (60, "cut2"), (66, "cut1"), (72, "cut2"), (80, "cut1"), (88, "cheer"), (100, "cut2"), (106, "cut1"), (112, "cut2"), (120, "cheer"), (132, "proud"), (144, "cheer2")]),
+         A("engineer", -0.55, 1.05, 1.95, [[(0, "proud"), (8, "handover"), (16, "proud2"), (24, "handover"), (32, "proud"), (40, "handover"), (48, "proud2"), (56, "handover"), (64, "point_r"), (72, "proud"), (80, "cheer"), (88, "proud2"), (96, "handover"), (104, "cheer"), (112, "proud2"), (120, "cheer2"), (128, "proud"), (136, "cheer"), (142, "handover"), (147, "proud")]]),
+         A("charity1", 0.25, 1.05, 1.86, [[(0, "idle"), (8, "idle2"), (16, "handover"), (24, "proud"), (32, "cut1"), (38, "cut2"), (44, "cut1"), (50, "cut2"), (56, "cut1"), (62, "cut2"), (68, "cut1"), (74, "cut2"), (80, "cheer"), (86, "proud"), (92, "cheer2"), (98, "cut1"), (104, "cut2"), (110, "cheer"), (116, "cheer2"), (122, "proud"), (128, "proud2"), (134, "cheer"), (140, "proud"), (146, "laugh1")]]),
+         A("charity2", 1.05, 1.05, 1.90, [[(0, "idle2"), (8, "idle"), (16, "handover"), (24, "proud2"), (30, "cut1"), (36, "cut2"), (42, "cut1"), (48, "cut2"), (54, "cut1"), (60, "cut2"), (66, "cut1"), (72, "cut2"), (78, "cut1"), (84, "cheer"), (90, "proud"), (96, "cut2"), (102, "cut1"), (108, "cut2"), (114, "cheer"), (120, "cheer2"), (126, "proud"), (132, "proud2"), (138, "cheer"), (144, "cheer2"), (150, "cheer")]]),
      ])
 
 # ---- S13 market payoff + loop: 50.00-54.29 s, global 1501..1629 (129 f)
@@ -187,8 +186,8 @@ shot(id="S13", set="market", f0=1501, f1=1629,
                     (80, (0.26, -7.0, 1.68), (0.27, 0.6, 0.60), 33.4),
                     (128, (0.26, -7.0, 1.68), (0.27, 0.6, 0.52), 32.56)]),
      actors=[
-         A("engineer", -0.55, 0.20, 2.02, [(0, "hold_ticket"), (10, "hold_ticket2"), (20, "cheer"), (32, "hold_ticket"), (44, "hold_ticket2"), (56, "cheer2"), (68, "hold_ticket"), (80, "proud"), (90, "hold"), (98, "toss1"), (104, "toss2"), (110, "toss1"), (116, "toss2"), (122, "toss1"), (126, "toss1")]),
-         A("cashier", 1.12, -0.35, 1.90, [(0, "laugh1"), (10, "cheer"), (20, "cheer2"), (32, "laugh1"), (44, "cheer"), (56, "cheer2"), (68, "proud"), (80, "proud2"), (92, "flat"), (104, "flat2"), (114, "flat"), (122, "flat2"), (127, "flat")]),
+         A("engineer", -0.55, 0.20, 2.02, [[(0, "hold_ticket"), (8, "hold_ticket2"), (16, "cheer"), (24, "hold_ticket"), (32, "hold_ticket2"), (40, "cheer2"), (48, "hold_ticket"), (56, "proud"), (64, "hold"), (72, "hold_l"), (80, "proud"), (86, "proud2"), (92, "toss1"), (97, "toss2"), (102, "toss1"), (107, "toss2"), (112, "toss1"), (117, "toss2"), (122, "toss1"), (126, "toss1")]]),
+         A("cashier", 1.12, -0.35, 1.90, [[(0, "laugh1"), (8, "cheer"), (16, "cheer2"), (24, "laugh1"), (32, "cheer"), (40, "cheer2"), (48, "laugh1"), (56, "proud"), (64, "proud2"), (72, "laugh1"), (80, "proud"), (86, "flat"), (92, "flat2"), (100, "flat"), (108, "flat2"), (116, "flat"), (122, "flat2"), (126, "flat")]]),
      ])
 
 SHOT_BY_ID = {s["id"]: s for s in SHOTS}
@@ -336,7 +335,7 @@ def sheet_strip(name, loc, size, mat, coll, rot=(0, 0, 0)):
 def extra_S1(sc, sh, n, C, mt):
     """full heap + flying/bouncing cups"""
     C_P = C["objetos"]
-    layers = heap_layers("heapS1", 0.48, 0.74, 0.47, 1.42, c=C_P, seed=5, spacing=0.20, cup_r=0.10, cup_h=0.14, layer_h=0.128, density=0.88)
+    layers = heap_layers("heapS1", 0.50, 0.74, 0.56, 1.80, c=C_P, seed=5, spacing=0.20, cup_r=0.10, cup_h=0.14, layer_h=0.128, density=0.88)
     # flying cups: from hand to top of heap, then vanish
     rnd = random.Random(3)
     toss_releases = [(5, "D"), (14, "D"), (23, "D"), (32, "D"), (41, "D"), (50, "D"), (59, "D"), (68, "D"), (92, "D")]
@@ -344,7 +343,7 @@ def extra_S1(sc, sh, n, C, mt):
     for i, (fs, hand) in enumerate(toss_releases):
         g = free_cup(sc, C_P, "flycup%d" % i, cups[i % len(cups)], lids[i % len(lids)], band)
         a = (-0.55 + 0.46, 0.15, 1.66)
-        b = (0.48 + rnd.uniform(-0.16, 0.16), 0.72 + rnd.uniform(-0.10, 0.06), 1.44 + rnd.uniform(-0.02, 0.05))
+        b = (0.50 + rnd.uniform(-0.30, 0.30), 0.72 + rnd.uniform(-0.10, 0.06), 1.80 + rnd.uniform(-0.10, 0.03))
         f1 = fs + 11
         keys = [(fs, a[0], a[1], a[2], 1.0)] + arc_keys(a, b, fs, f1, up=0.55, scale=1.0, fade=2)[1:]
         g.key(keys, hide=(max(0, fs), f1 + 3))
@@ -558,7 +557,7 @@ def extra_S12(sc, sh, n, C, mt):
 
 def extra_S13(sc, sh, n, C, mt):
     C_P = C["objetos"]; C_FX = C["fx"]
-    layers = heap_layers("heapS13", 0.48, 0.74, 0.47, 1.42, c=C_P, seed=5, spacing=0.20, cup_r=0.10, cup_h=0.14, layer_h=0.128, density=0.88)
+    layers = heap_layers("heapS13", 0.50, 0.74, 0.56, 1.80, c=C_P, seed=5, spacing=0.20, cup_r=0.10, cup_h=0.14, layer_h=0.128, density=0.88)
     t1 = sign("s13_miles", "1.25M MILES", (-0.42, 0.38, 2.40), 0.24, mt, C_FX, bg="gold", txt="plate")
     pop(t1, 18, dur=8, hide_at=98)
     t2 = sign("s13_tax", "TAX DEDUCTION", (0.72, 0.30, 2.26), 0.16, mt, C_FX, bg="green", txt="cream")

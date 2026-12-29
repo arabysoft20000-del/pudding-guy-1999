@@ -140,9 +140,9 @@ const POSES: Poses = {
 const USE: Record<string, string[]> = {
   engineer: ["idle", "idle2", "idle3", "talk1", "talk2", "talk3", "question", "shrug", "point_r", "point_l", "point_r2", "hold", "hold_l", "toss1", "toss2", "cheer", "cheer2", "hold_ticket", "hold_ticket2", "count", "count2", "proud", "proud2", "flat", "flat2", "shock", "shock2", "panic1", "panic2", "panic3", "push", "push2", "handover", "sweep1", "sweep2", "cut1", "cut2", "walk1", "walk2", "wait", "hold_receipt", "hold_receipt2", "hold_barcode"],
   cashier: ["idle", "idle2", "idle3", "talk1", "talk2", "talk3", "question", "shrug", "shock", "shock2", "flat", "proud", "proud2", "point_r", "point_l", "hold", "hold_l", "count", "count2", "cheer", "cheer2", "laugh1", "flat2", "wait"],
-  staff1: ["idle", "idle2", "idle3", "laugh1", "laugh2", "laugh3", "talk1", "talk2", "point_r", "point_l", "shock", "proud", "proud2", "wait", "shrug", "hold", "hold_l", "cheer", "cheer2"],
-  staff2: ["idle", "idle2", "idle3", "laugh1", "laugh2", "laugh3", "talk1", "talk2", "point_r", "point_l", "shock", "proud", "proud2", "wait", "shrug", "hold", "hold_l", "cheer", "cheer2"],
-  staff3: ["idle", "idle2", "idle3", "laugh1", "laugh2", "laugh3", "talk1", "talk2", "point_r", "point_l", "shock", "proud", "proud2", "wait", "shrug", "hold", "hold_l", "cheer", "cheer2"],
+  staff1: ["idle", "idle2", "idle3", "laugh1", "laugh2", "laugh3", "talk1", "talk2", "point_r", "point_l", "shock", "shock2", "proud", "proud2", "wait", "shrug", "hold", "hold_l", "cheer", "cheer2"],
+  staff2: ["idle", "idle2", "idle3", "laugh1", "laugh2", "laugh3", "talk1", "talk2", "point_r", "point_l", "shock", "shock2", "proud", "proud2", "wait", "shrug", "hold", "hold_l", "cheer", "cheer2"],
+  staff3: ["idle", "idle2", "idle3", "laugh1", "laugh2", "laugh3", "talk1", "talk2", "point_r", "point_l", "shock", "shock2", "proud", "proud2", "wait", "shrug", "hold", "hold_l", "cheer", "cheer2"],
   charity1: ["idle", "idle2", "idle3", "talk1", "talk2", "cut1", "cut2", "handover", "proud", "proud2", "cheer", "cheer2", "point_l", "laugh1", "shock", "wait", "shrug", "hold", "hold_l"],
   charity2: ["idle", "idle2", "idle3", "talk1", "talk2", "cut1", "cut2", "handover", "proud", "proud2", "cheer", "cheer2", "point_l", "laugh1", "shock", "wait", "shrug", "hold", "hold_l"],
 };

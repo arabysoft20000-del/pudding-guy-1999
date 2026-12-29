@@ -1439,6 +1439,18 @@
 "char": "staff1",
 "pose": "shock"
 },
+"staff1_shock2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+159,
+403,
+614,
+1170
+],
+"char": "staff1",
+"pose": "shock2"
+},
 "staff1_shrug": {
 "w": 774,
 "h": 1200,
@@ -1667,6 +1679,18 @@
 "char": "staff2",
 "pose": "shock"
 },
+"staff2_shock2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+160,
+399,
+613,
+1169
+],
+"char": "staff2",
+"pose": "shock2"
+},
 "staff2_shrug": {
 "w": 774,
 "h": 1200,
@@ -1894,6 +1918,18 @@
 ],
 "char": "staff3",
 "pose": "shock"
+},
+"staff3_shock2": {
+"w": 774,
+"h": 1200,
+"bbox": [
+159,
+457,
+614,
+1170
+],
+"char": "staff3",
+"pose": "shock2"
 },
 "staff3_shrug": {
 "w": 774,
